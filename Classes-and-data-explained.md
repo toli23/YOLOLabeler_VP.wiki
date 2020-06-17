@@ -1,4 +1,3 @@
-# Classes and data explained
 In this section we will how the data is structured and what classes are used for our project. The main class that stores the most important information is `public class Scene` which contains variety of information and custom classes like `public class ImageBoxes`, `public class ClassesDoc`, `public class ActionStack` and `public class MyPoint`:
 ```c#
 /// <summary>
