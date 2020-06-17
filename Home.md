@@ -4,4 +4,4 @@ Welcome to the YOLO Labeller wiki!
 * [README.md](https://github.com/toli23/YOLOLabeler_VP/blob/master/README.md)
 
 ## Technical Guide
-* Classes and data explained
+* [Classes and data explained](https://github.com/toli23/YOLOLabeler_VP/wiki/Classes-and-data-explained)
